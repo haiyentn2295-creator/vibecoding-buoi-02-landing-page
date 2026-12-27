@@ -59,6 +59,18 @@ footer {padding:26px 0;border-top:1px solid #d6e4da}
  header .btn {padding:12px 10px;font-size:14px}
  footer .wrap {flex-direction:column;align-items:start;gap:6px}
 }
+@media (width < 700px) {
+  header {flex-direction:column}
+  nav {order:0}
+  nav, header .btn, .tag, small {font-size:16px}
+  .btn, nav a, input, textarea {min-height:44px}
+  .btn, header > *, nav a, footer .wrap > * {
+    min-width:0;
+    max-width:100%;
+    overflow-wrap:anywhere;
+  }
+  html {overflow-x:clip}
+}
 </style>
 </head>
 <body>
