@@ -1,179 +1,143 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tư vấn Xanh giúp chủ cửa hàng nhỏ lựa chọn giải pháp phù hợp, dễ hiểu và tiết kiệm thời gian.">
-  <title>Tư vấn Xanh — Giải pháp phù hợp cho cửa hàng của bạn</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tư vấn Xanh | Chuyển đổi số cho cửa hàng nhỏ</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;color:#133f35;font:17px/1.6 Arial,sans-serif;overflow-wrap:anywhere}
+.wrap {width:min(1120px,90%);margin:auto}
+header,nav,footer .wrap,.brand {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+header {padding:18px 0}
+.brand {font-size:23px;font-weight:800;letter-spacing:-1px;gap:9px}
+.brand::before {content:'';width:26px;height:26px;background:linear-gradient(135deg,#078457 47%,transparent 48% 53%,#078457 54%);border-radius:90% 0}
+nav {gap:clamp(16px,3vw,44px)}
+a {color:inherit;text-decoration:none;font-weight:bold;padding:10px 0}
+nav a:hover {text-decoration:underline}
+.btn {display:inline-block;background:#006744;color:white;border:0;border-radius:12px;padding:15px 25px;font:700 17px/1.4 Arial,sans-serif;text-align:center}
+header .btn {padding:12px 18px;font-size:16px}
+a.btn:hover {background:#00472f}
+:focus-visible {outline:4px solid #943900;outline-offset:4px;box-shadow:0 0 0 4px white}
+section {padding:clamp(44px,5vw,76px) 0}
+.hero,#quy-trinh {background:#eef8ef}
+.split,.three {display:grid;align-items:center;grid-template-columns:1.1fr 1fr;gap:5%}
+.split>*,.three>* {min-width:0}
+h1,h2,h3,p {margin:0}
+h1,h2,h3 {line-height:1.2;letter-spacing:-.035em;text-wrap:balance}
+h1 {font-size:clamp(37px,4.6vw,64px);margin:16px 0 20px}
+h1 span,.tag {color:#00704b}
+.tag {font-size:14px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase}
+p {color:#405950}
+.hero p {max-width:49ch;font-size:19px;margin-bottom:28px}
+.hero .btn::after {content:' →';margin-left:12px}
+svg {display:block;width:100%;height:auto}
+h2 {font-size:clamp(29px,3vw,41px);margin-bottom:32px}
+h3 {font-size:22px;margin-bottom:10px}
+.three {grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;margin:0;padding:0;list-style:none}
+article {border:1px solid #d6e4da;border-radius:20px;padding:26px}
+article svg,li b {width:50px;height:50px;padding:11px;background:#daf4e4;border-radius:15px;margin-bottom:20px;color:#006744}
+article:nth-child(2) svg {background:#ffedc5;color:#80410b}
+article:last-child svg {background:#e7edff;color:#354d96}
+li b {display:grid;place-items:center;background:#145541;color:white;border-radius:50%}
+#dang-ky .wrap {background:#103f34;padding:clamp(20px,5vw,64px);border-radius:26px;color:white}
+#dang-ky p {color:#e0f1e8}
+form {background:white;color:#133f35;padding:clamp(18px,3vw,32px);border-radius:16px}
+label {display:block;font-weight:bold}
+input,textarea {display:block;width:100%;min-width:0;border:1px solid #70867c;border-radius:8px;font:inherit;padding:10px;margin:5px 0 16px;resize:vertical}
+button {width:100%}
+small {display:block;margin-top:12px}
+footer {padding:26px 0;border-top:1px solid #d6e4da}
+@media(max-width:800px){
+ .split,.three {grid-template-columns:minmax(0,1fr);gap:24px}
+ nav {order:3;width:100%;justify-content:space-evenly;font-size:15px;gap:8px}
+ header {gap:8px;padding:14px 0 4px}
+ .hero svg {max-width:410px;margin:auto}
+ .hero p {font-size:17px}
+ .brand {font-size:19px;gap:5px}
+ .brand::before {width:20px;height:20px}
+ header .btn {padding:12px 10px;font-size:14px}
+ footer .wrap {flex-direction:column;align-items:start;gap:6px}
+}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Tư vấn Xanh - Trang chủ">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 21c-4.2 0-7.5-3.1-7.5-7.2C4.5 9 7.7 5.5 12 3c4.3 2.5 7.5 6 7.5 10.8C19.5 17.9 16.2 21 12 21Z"/><path d="M12 20V8m0 6-4-4m4 7 4-5"/></svg>
-        </span>
-        <span>Tư vấn <strong>Xanh</strong></span>
-      </a>
-
-      <nav class="main-nav" aria-label="Điều hướng chính">
-        <a href="#loi-ich">Lợi ích</a>
-        <a href="#quy-trinh">Quy trình</a>
-        <a href="#lien-he">Liên hệ</a>
-      </nav>
-
-      <a class="button button-small header-cta" href="#dang-ky">Đăng ký tư vấn</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <!-- 2. Hero -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow"><span></span> Tư vấn dành riêng cho chủ cửa hàng nhỏ</p>
-          <h1 id="hero-title">Giải pháp đúng nhu cầu,<br><em>đơn giản để bắt đầu.</em></h1>
-          <p class="hero-description">Chúng tôi lắng nghe thực tế cửa hàng của bạn, rồi đề xuất phương án dễ hiểu — không phức tạp, không phát sinh không cần thiết.</p>
-          <div class="hero-actions">
-            <a class="button" href="#dang-ky">Đăng ký tư vấn <span aria-hidden="true">→</span></a>
-            <a class="text-link" href="#quy-trinh">Xem quy trình <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-
-        <div class="hero-visual" aria-label="Minh họa tư vấn cho cửa hàng">
-          <div class="shape shape-one"></div>
-          <div class="shape shape-two"></div>
-          <div class="consult-card">
-            <div class="card-top">
-              <span class="avatar">TX</span>
-              <div><strong>Chuyên gia tư vấn</strong><small><i></i> Sẵn sàng hỗ trợ</small></div>
-            </div>
-            <div class="mini-chart">
-              <div class="chart-head"><span>Hiệu quả cửa hàng</span><strong>+24%</strong></div>
-              <div class="bars" aria-hidden="true">
-                <span style="height:38%"></span><span style="height:52%"></span><span style="height:46%"></span><span style="height:68%"></span><span style="height:82%"></span><span style="height:72%"></span><span style="height:92%"></span>
-              </div>
-            </div>
-            <div class="card-note">
-              <span aria-hidden="true">✓</span>
-              <div><small>Đề xuất dành cho bạn</small><strong>Đã tối ưu</strong></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Lợi ích -->
-    <section class="benefits section" id="loi-ich" aria-labelledby="benefit-title">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow"><span></span> Vì sao chọn chúng tôi</p>
-          <h2 id="benefit-title">Tư vấn gần gũi, tập trung vào điều bạn cần</h2>
-        </div>
-        <div class="benefit-grid">
-          <article class="benefit-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5Z"/><path d="M8 9h8M8 12h5"/></svg>
-            </div>
-            <h3>Dễ hiểu</h3>
-            <p>Ngôn ngữ rõ ràng, tránh thuật ngữ phức tạp. Bạn biết chính xác nên làm gì tiếp theo.</p>
-          </article>
-          <article class="benefit-card featured">
-            <div class="icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4V2m8 10h2M12 20v2M4 12H2"/></svg>
-            </div>
-            <h3>Đúng nhu cầu</h3>
-            <p>Được thiết kế dựa trên quy mô, ngân sách và mục tiêu thực tế của cửa hàng.</p>
-          </article>
-          <article class="benefit-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>
-            </div>
-            <h3>Tiết kiệm thời gian</h3>
-            <p>Đi thẳng vào giải pháp, không lan man. Bạn có thể ra quyết định nhanh và tự tin hơn.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Quy trình -->
-    <section class="process section" id="quy-trinh" aria-labelledby="process-title">
-      <div class="container">
-        <div class="section-heading centered">
-          <p class="eyebrow"><span></span> Quy trình đơn giản</p>
-          <h2 id="process-title">Chỉ 3 bước để bắt đầu</h2>
-        </div>
-        <ol class="process-list">
-          <li>
-            <span class="step-number">01</span>
-            <div class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
-            <h3>Gửi yêu cầu</h3>
-            <p>Chia sẻ vài thông tin cơ bản về cửa hàng và nhu cầu của bạn.</p>
-          </li>
-          <li>
-            <span class="step-number">02</span>
-            <div class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5Z"/><path d="M8 9h8M8 12h5"/></svg></div>
-            <h3>Trao đổi</h3>
-            <p>Chúng tôi lắng nghe kỹ để làm rõ mục tiêu và hạn chế hiện tại.</p>
-          </li>
-          <li>
-            <span class="step-number">03</span>
-            <div class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10m5 10V6m5 14v-7m5 7V4"/><path d="m3 8 6-4 5 6 7-7"/></svg></div>
-            <h3>Nhận đề xuất</h3>
-            <p>Nhận phương án phù hợp, dễ áp dụng và rõ các bước tiếp theo.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 5. CTA + form minh họa -->
-    <section class="registration section" id="dang-ky" aria-labelledby="form-title">
-      <div class="container registration-grid">
-        <div class="registration-copy">
-          <p class="eyebrow light"><span></span> Bắt đầu hôm nay</p>
-          <h2 id="form-title">Bạn đã sẵn sàng cho một giải pháp phù hợp?</h2>
-          <p>Cho chúng tôi biết nhu cầu của bạn. Chuyên gia sẽ giúp xác định bước đi đơn giản nhất.</p>
-          <div class="trust-point"><span>✓</span><div><strong>Hoàn toàn miễn phí</strong><small>Không ràng buộc khi tư vấn</small></div></div>
-        </div>
-
-        <form class="consult-form" id="consult-form">
-          <div class="form-field">
-            <label for="full-name">Họ tên</label>
-            <input id="full-name" name="fullName" type="text" placeholder="Nguyễn Văn A" autocomplete="name" required>
-          </div>
-          <div class="form-field">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" placeholder="ban@example.com" autocomplete="email" required>
-          </div>
-          <div class="form-field">
-            <label for="need">Nhu cầu</label>
-            <textarea id="need" name="need" rows="4" placeholder="Bạn đang cần tư vấn về điều gì?" required></textarea>
-          </div>
-          <button class="button form-button" type="submit">Gửi yêu cầu <span aria-hidden="true">→</span></button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <!-- 6. Footer -->
-  <footer class="site-footer" id="lien-he">
-    <div class="container footer-inner">
-      <a class="brand footer-brand" href="#top">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 21c-4.2 0-7.5-3.1-7.5-7.2C4.5 9 7.7 5.5 12 3c4.3 2.5 7.5 6 7.5 10.8C19.5 17.9 16.2 21 12 21Z"/><path d="M12 20V8m0 6-4-4m4 7 4-5"/></svg>
-        </span>
-        <span>Tư vấn <strong>Xanh</strong></span>
-      </a>
-      <address>
-        <a href="mailto:hello@tuvanxanh.vn">hello@tuvanxanh.vn</a>
-        <a href="tel:+842812345678">(028) 1234 5678</a>
-      </address>
-      <p>© 2026 Tư vấn Xanh. Tất cả dữ liệu đều là giả lập.</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+<!-- 1. Đầu trang -->
+<header class="wrap">
+  <div class="brand">Tư vấn Xanh</div>
+  <nav aria-label="Điều hướng chính"><a href="#loi-ich">Lợi ích</a><a href="#quy-trinh">Quy trình</a><a href="#lien-he">Liên hệ</a></nav>
+  <a class="btn" href="#dang-ky">Đăng ký tư vấn</a>
+</header>
+<main>
+<!-- 2. Giới thiệu và hình cửa hàng vẽ trực tiếp bằng SVG -->
+<section class="hero">
+ <div class="wrap split">
+  <div>
+   <div class="tag">Tư vấn chuyển đổi số</div>
+   <h1>Bớt giờ ghi sổ,<br><span>thêm giờ bán hàng</span></h1>
+   <p>Tư vấn Xanh giúp cửa hàng nhỏ chọn công cụ dễ dùng để quản lý đơn hàng, tồn kho và doanh thu ngay trên điện thoại.</p>
+   <a class="btn" href="#dang-ky">Đăng ký tư vấn</a>
+  </div>
+  <svg viewBox="0 0 500 370" aria-hidden="true" stroke="#123f35" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+   <circle cx="252" cy="185" r="177" fill="#ccebd4" stroke="none"/>
+   <circle cx="392" cy="65" r="34" fill="#ffca63" stroke="none"/>
+   <ellipse cx="251" cy="332" rx="218" ry="15" fill="#a5d6b8" stroke="none"/>
+   <path fill="#fff9e8" d="M88 129H391V326H88Z"/>
+   <path fill="#bfe2de" d="M111 171H239V270H111ZM264 171H351V326H264Z"/>
+   <path stroke="white" stroke-width="8" d="M132 224l32-33m-13 42 39-41m93 23 23-23"/>
+   <path d="M175 172v97m101-12v17"/>
+   <rect x="103" y="265" width="144" height="15" rx="5" fill="#ffca63"/>
+   <path fill="#10845e" d="M68 123l33-59h277l32 59v10a28.5 28.5 0 0 1-57 0 28.5 28.5 0 0 1-57 0 28.5 28.5 0 0 1-57 0 28.5 28.5 0 0 1-57 0 28.5 28.5 0 0 1-57 0 28.5 28.5 0 0 1-57 0Z"/>
+   <path fill="#fff9e8" d="M125 133v-10l22-59h46l-11 59v10a28.5 28.5 0 0 1-57 0Zm114 0V64h47l10 59v10a28.5 28.5 0 0 1-57 0Zm114 0v-10l-21-59h46l32 59v10a28.5 28.5 0 0 1-57 0Z"/>
+   <path d="M68 123h342M57 327h389"/>
+   <path fill="#48ad77" d="M76 281Q11 262 30 214Q77 227 76 281Q64 206 106 197Q126 245 76 281Q111 237 134 252Q124 286 76 281Z"/>
+   <path fill="#ffb957" d="M47 280h61l-9 46H56Z"/>
+   <g transform="rotate(7 395 239)">
+    <rect x="341" y="144" width="114" height="187" rx="19" fill="#174e42"/>
+    <rect x="349" y="152" width="98" height="169" rx="13" fill="white"/>
+    <path d="M386 162h24m-23 149h22"/>
+    <path fill="#99deaa" d="M365 270v-27h14v27zm25 0v-43h14v43zm25 0v-62h14v62z"/>
+    <path fill="none" stroke="#008356" stroke-width="6" d="M365 221l22-22 12 6 25-24m-16 0h16v15"/>
+    <path d="M366 286h61" stroke="#b2d4bf"/>
+   </g>
+   <circle cx="65" cy="69" r="32" fill="#ffcf68"/><path fill="none" stroke-width="6" d="M51 69l10 10 19-21"/>
+  </svg>
+ </div>
+</section>
+<!-- 3. Lợi ích -->
+<section id="loi-ich" class="wrap">
+ <h2>Việc bán hàng nhẹ hơn mỗi ngày</h2>
+ <div class="three">
+  <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8m-8 5 3 3 5-5"/></svg>
+   <h3>Không bỏ sót đơn</h3><p>Gom đơn tại quầy và đơn online vào một danh sách để biết đơn nào còn chờ giao.</p></article>
+  <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7l9-5 9 5v10l-9 5-9-5ZM3 7l9 5 9-5m-9 5v10M7 5l9 5"/></svg>
+   <h3>Biết khi nào cần nhập hàng</h3><p>Xem số lượng còn lại của từng mặt hàng và nhận nhắc nhở khi hàng sắp hết.</p></article>
+  <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v18h19M7 17v-5m5 5V8m5 9V4"/></svg>
+   <h3>Chốt sổ nhanh hơn</h3><p>Xem tổng tiền bán được trong ngày mà không phải cộng từng hóa đơn.</p></article>
+ </div>
+</section>
+<!-- 4. Quy trình -->
+<section id="quy-trinh"><div class="wrap">
+ <h2>Ba bước để bắt đầu</h2>
+ <ol class="three">
+  <li><b>01</b><h3>Chia sẻ khó khăn</h3><p>Bạn kể việc nào đang tốn nhiều thời gian nhất ở cửa hàng.</p></li>
+  <li><b>02</b><h3>Chọn công cụ</h3><p>Chúng tôi cùng bạn so sánh tính năng và chi phí theo ngân sách của cửa hàng.</p></li>
+  <li><b>03</b><h3>Thử ngay tại cửa hàng</h3><p>Bạn được hướng dẫn từng bước trên điện thoại, từ nhập đơn đến xem báo cáo.</p></li>
+ </ol>
+</div></section>
+<!-- 5. Đăng ký minh họa -->
+<section id="dang-ky"><div class="wrap split">
+ <div><h2>Đăng ký tư vấn</h2><p>Bạn muốn bắt đầu từ đâu? Hãy kể ngắn gọn về cửa hàng và việc bạn muốn làm nhanh hơn.</p></div>
+ <form method="dialog" aria-label="Đăng ký tư vấn minh họa">
+  <label for="ten">Họ tên</label><input id="ten" autocomplete="name">
+  <label for="email">Email</label><input id="email" type="email" autocomplete="email">
+  <label for="nhu-cau">Nhu cầu</label><textarea id="nhu-cau" rows="3"></textarea>
+  <button class="btn" type="button" aria-describedby="ghi-chu">Gửi yêu cầu tư vấn</button>
+  <small id="ghi-chu">Đây là form minh họa. Nút gửi không chuyển dữ liệu đi đâu.</small>
+ </form>
+</div></section>
+</main>
+<!-- 6. Liên hệ -->
+<footer id="lien-he"><div class="wrap"><strong>Tư vấn Xanh · Doanh nghiệp giả lập</strong><span>Liên hệ qua email · tuvanxanh@example.com</span></div></footer>
 </body>
 </html>
